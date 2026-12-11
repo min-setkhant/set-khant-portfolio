@@ -710,3 +710,50 @@ span {
         height: 290px;
     }
 }
+
+/* =========================================
+   HERO PORTRAIT - COMPACT SIZE OVERRIDE
+========================================= */
+
+.hero-visual {
+    width: 100% !important;
+    max-width: 260px !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-frame {
+    width: 100% !important;
+    max-width: 220px !important;
+    padding: 7px !important;
+    margin: 0 auto !important;
+}
+
+.profile-photo {
+    width: 100% !important;
+    height: 260px !important;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.profile-decoration {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 650px) {
+    .hero-visual {
+        max-width: 220px !important;
+    }
+
+    .profile-frame {
+        max-width: 190px !important;
+    }
+
+    .profile-photo {
+        height: 230px !important;
+    }
+}
