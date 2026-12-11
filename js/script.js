@@ -1,14 +1,21 @@
 
-// Portfolio website JavaScript
+// Automatically update the footer year
+const yearElement = document.getElementById("year");
 
-console.log("Welcome to Set Khant's Portfolio!");
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
 
-// Highlight navigation links when clicked
-const navLinks = document.querySelectorAll("nav a");
+// Smooth navigation for internal links
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", function (event) {
+        const target = document.querySelector(this.getAttribute("href"));
 
-navLinks.forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.forEach(item => item.classList.remove("active"));
-    link.classList.add("active");
-  });
+        if (target) {
+            event.preventDefault();
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    });
 });
