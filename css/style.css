@@ -651,3 +651,61 @@ span {
     border-color: var(--primary-color);
     letter-spacing: 0.3px;
 }
+
+/* =========================================
+   PROFESSIONAL PROFILE PHOTO
+========================================= */
+
+.profile-frame {
+    width: 100%;
+    max-width: 370px;
+    margin: auto;
+    padding: 12px;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        rgba(56, 189, 248, 0.15),
+        rgba(129, 140, 248, 0.05)
+    );
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.profile-photo {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 14px;
+}
+
+.profile-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 5px 5px;
+    color: var(--primary-color);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.profile-dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #22c55e;
+}
+
+@media (max-width: 650px) {
+    .profile-frame {
+        max-width: 300px;
+    }
+
+    .profile-photo {
+        height: 350px;
+    }
+}
